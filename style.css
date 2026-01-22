@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #8fc3df;
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+.container {
+  background: rgb(227, 162, 162);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #aae4a4;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(205, 135, 188);
+}
